@@ -571,7 +571,9 @@ kbd { display: inline-block; min-width: 1.8em; padding: 0 .45em; border: 1px sol
   .brand-mark { width: 28px; height: 28px; }
   .header-tools { gap: 0; }
   .tool-divider { margin-inline: .15rem; }
-  .view--home { padding-top: .6rem; }
+  /* The orbit's rotating square extends beyond the viewport at 45 degrees.
+     Clip only its horizontal overflow, leaving vertical scrolling intact. */
+  .view--home { padding-top: .6rem; overflow-x: clip; }
   .book-stage { --book-scale: .8; min-height: calc(330px * var(--book-scale) + 2.2rem); }
   .book-caption { display: none; }
   .halo { width: 82vw; }

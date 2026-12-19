@@ -1,11 +1,11 @@
 /* FalGir (c) 2026 FalGir contributors. AGPL-3.0-only with section 7(b) attribution. See LICENSE, NOTICE and LICENSE-MIT. */
 /* FalGir service worker: the app, the poems and the fonts work offline after the first visit.
    Recitations (audio/) are streamed from the network and never cached: together they are about 80 MB. */
-const CACHE = 'falgir-1.0.0-release';
+const CACHE = 'falgir-1.0.0-orbit';
 const SHELL = [
   './',
   'index.html',
-  'assets/css/main.css?v=1.0.0-release',
+  'assets/css/main.css?v=1.0.0-orbit',
   'assets/js/app.js?v=1.0.0-release',
   'data/divan.js?v=1.0.0-final',
   'assets/fonts/Vazirmatn-Regular.woff2',
