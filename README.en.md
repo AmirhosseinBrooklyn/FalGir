@@ -26,7 +26,7 @@ FalGir brings the Persian tradition of consulting the Divan of Hafez to the web.
 <img src="assets/readme/home-light.png" width="49%" alt="Light home">
 <img src="assets/readme/home-dark.png" width="49%" alt="Dark home">
 </p>
-<p align="center"><img src="assets/readme/result.png" width="100%" alt="Ghazal and interpretation"></p>
+<p align="center"><img src="assets/readme/result.png" width="100%" alt="Ghazal 42, its interpretation and audio player in dark mode"></p>
 
 ## ✨ Features
 
@@ -76,9 +76,11 @@ Only after editing `data/hafez.json`, run `python3 tools/build_data.py` to regen
 | Vazirmatn | Saber Rastikerdar | [SIL OFL 1.1](assets/fonts/OFL-Vazirmatn.txt) |
 | Page turns | [Book Flip Sounds](https://opengameart.org/content/book-flip-sounds) · Voltiment555 | CC0 |
 
-The redesigned code is licensed under [AGPL-3.0-only](LICENSE). Keep the author credit and repository URL as described in [NOTICE](NOTICE). If you run a modified version over a network, offer its corresponding source to users as required by section 13.
+### Using FalGir in your project
 
-[Potk](https://fontiran.com/fonts/potk) by Mahdi Ershadi is licensed separately. Please purchase the appropriate license from Font Iran for your own project.
+If you use code from this redesign, you must comply with the [AGPL-3.0-only license](LICENSE) and the [attribution requirement](NOTICE). **Keep the FalGir name and the link to the [project repository](https://github.com/AmirhosseinBrooklyn/FalGir).** If users interact with your modified version over a network, prominently offer them free access to the complete corresponding source for that version.
+
+[Potk](https://fontiran.com/fonts/potk), designed by Mahdi Ershadi, is licensed separately. Please purchase the appropriate license for your project from [Font Iran](https://fontiran.com/fonts/potk).
 
 ---
 

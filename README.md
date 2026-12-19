@@ -26,7 +26,7 @@
 <img src="assets/readme/home-light.png" width="49%" alt="خانه در روز">
 <img src="assets/readme/home-dark.png" width="49%" alt="خانه در شب">
 </p>
-<p align="center"><img src="assets/readme/result.png" width="100%" alt="غزل و تعبیر"></p>
+<p align="center"><img src="assets/readme/result.png" width="100%" alt="غزل ۴۲ حافظ، تعبیر و دکلمه در حالت تاریک"></p>
 
 ## ✨ امکانات
 
@@ -76,9 +76,11 @@ python3 -m http.server 8000 --bind 127.0.0.1
 | وزیرمتن | صابر راستی‌کردار | [SIL OFL 1.1](assets/fonts/OFL-Vazirmatn.txt) |
 | صدای ورق زدن | [Book Flip Sounds](https://opengameart.org/content/book-flip-sounds) · Voltiment555 | CC0 |
 
-کد بازطراحی فال‌گیر با مجوز [AGPL-3.0-only](LICENSE) منتشر می‌شود. در نسخه‌های برگرفته از آن، نام بازطراح و پیوند مخزن را طبق [شرط حفظ اعتبار](NOTICE) نگه دارید. اگر نسخهٔ تغییریافته را روی شبکه ارائه می‌کنید، کد منبع همان نسخه را مطابق بند ۱۳ در دسترس کاربران قرار دهید.
+### استفاده از کد فال‌گیر
 
-قلم [پتک](https://fontiran.com/fonts/potk) اثر مهدی ارشادی مجوز جداگانه دارد. برای استفاده در پروژهٔ خودتان، لطفاً مجوز مناسب را از فونت‌ایران بخرید.
+برای استفاده از کد این بازطراحی، رعایت [مجوز AGPL-3.0-only](LICENSE) و [شرط حفظ اعتبار](NOTICE) الزامی است. **نام فال‌گیر و پیوند [مخزن پروژه](https://github.com/AmirhosseinBrooklyn/FalGir) را حفظ کنید** و اگر نسخهٔ تغییریافته را روی شبکه ارائه می‌کنید، راه دریافت رایگان کد منبع کامل همان نسخه را به‌روشنی در دسترس همهٔ کاربران آن قرار دهید.
+
+قلم [پتک](https://fontiran.com/fonts/potk) اثر مهدی ارشادی **مجوز جداگانه‌ای** دارد. برای استفاده در پروژهٔ خودتان، لطفاً مجوز مناسب را از [فونت‌ایران](https://fontiran.com/fonts/potk) تهیه کنید.
 
 ---
 
