@@ -1,10 +1,10 @@
 /* FalGir service worker: the app, the poems and the fonts work offline after the first visit.
    Recitations (audio/) are streamed from the network and never cached: together they are about 80 MB. */
-const CACHE = 'falgir-1.0.0-final';
+const CACHE = 'falgir-1.0.0-fonts';
 const SHELL = [
   './',
   'index.html',
-  'assets/css/main.css?v=1.0.0-final',
+  'assets/css/main.css?v=1.0.0-fonts',
   'assets/js/app.js?v=1.0.0-final',
   'data/divan.js?v=1.0.0-final',
   'assets/fonts/Vazirmatn-Regular.woff2',
@@ -16,14 +16,11 @@ const SHELL = [
   'assets/img/icon.svg',
   'assets/sound/pages.m4a',
 ];
-// Optional files (the Potk font may be left out of a public copy): cached when present.
-const OPTIONAL = ['assets/fonts/Potk.woff2'];
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     await cache.addAll(SHELL);
-    await Promise.all(OPTIONAL.map(url => cache.add(url).catch(() => {})));
     await self.skipWaiting();
   })());
 });
