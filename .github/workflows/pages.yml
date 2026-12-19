@@ -1,4 +1,4 @@
-name: Deploy FalGir to GitHub Pages
+name: FalGir Pages
 
 on:
   push:

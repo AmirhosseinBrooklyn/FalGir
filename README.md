@@ -7,7 +7,7 @@
 <p dir="ltr">
 <a href="https://amirhosseinbrooklyn.github.io/FalGir/"><img src="https://img.shields.io/badge/Open-Divan-bb044b?style=flat-square&logo=githubpages&logoColor=white" alt="Live demo"></a>
 <a href="https://github.com/AmirhosseinBrooklyn/FalGir/releases/tag/v1.0.0"><img src="https://img.shields.io/github/v/release/AmirhosseinBrooklyn/FalGir?style=flat-square&logo=github&logoColor=white" alt="Latest release"></a>
-<a href="https://github.com/AmirhosseinBrooklyn/FalGir/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/AmirhosseinBrooklyn/FalGir/deploy.yml?style=flat-square&logo=githubactions&logoColor=white" alt="Pages"></a>
+<a href="https://github.com/AmirhosseinBrooklyn/FalGir/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/AmirhosseinBrooklyn/FalGir/pages.yml?style=flat-square&logo=githubactions&logoColor=white" alt="Pages"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-00193e?style=flat-square" alt="AGPL-3.0-only"></a>
 <a href="https://github.com/AmirhosseinBrooklyn/FalGir"><img src="https://img.shields.io/github/stars/AmirhosseinBrooklyn/FalGir?style=flat-square&logo=github&logoColor=white" alt="Stars"></a>
 </p>
