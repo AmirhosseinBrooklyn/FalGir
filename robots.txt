@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amirhosseinbrooklyn.github.io/FalGir/sitemap.xml
