@@ -4,8 +4,3 @@ Thumbs.db
 .vscode/
 .idea/
 __pycache__/
-
-# Potk (© Mahdi Ershadi, all rights reserved) comes without a licence file. It is kept out of the
-# public repository until you have a licence that allows web use. Without it the page falls back
-# to Vazirmatn. Delete this line once you are licensed to publish the font.
-assets/fonts/Potk.woff2

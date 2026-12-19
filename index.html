@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- FalGir (c) 2026 FalGir contributors. AGPL-3.0-only with section 7(b) attribution. See LICENSE, NOTICE and LICENSE-MIT. -->
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="utf-8">
@@ -30,8 +31,9 @@
 
   <!-- The cover and the two interface fonts are needed for the first screen. -->
   <link rel="preload" href="assets/img/hafez-cover.jpg" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/fonts/Potk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/main.css?v=1.0.0-fonts">
+  <link rel="stylesheet" href="assets/css/main.css?v=1.0.0-release">
 
   <!-- Apply the saved or system theme before the first paint, so the page never flashes. -->
   <script>
@@ -256,6 +258,7 @@
     <div class="shell footer-inner">
       <p class="footer-quote">«بر سر تربت ما چون گذری همت خواه / که زیارتگه رندان جهان خواهد بود»</p>
       <div class="footer-meta">
+        <p><a href="https://github.com/AmirhosseinBrooklyn/FalGir">کد منبع</a> · <a href="https://github.com/AmirhosseinBrooklyn/FalGir/blob/main/NOTICE">مجوز AGPL-3.0 و شرایط استفاده</a></p>
         <p>نسخهٔ بازطراحی‌شده بر پایهٔ <a href="https://github.com/0xramin/FalGir" rel="noopener">FalGir</a> (مجوز MIT). متن غزل‌ها و تعبیرها از <a href="https://github.com/mahmoud-eskandari/HafezFaalDatabase" rel="noopener">HafezFaalDatabase</a>.</p>
         <p>خواجه شمس‌الدین محمد حافظ شیرازی، سدهٔ هشتم هجری</p>
       </div>
@@ -355,7 +358,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
-  <script src="assets/js/app.js?v=1.0.0-final" defer></script>
+  <script src="assets/js/app.js?v=1.0.0-release" defer></script>
   <noscript><p class="noscript">برای گرفتن فال، جاوااسکریپت مرورگر را روشن کنید.</p></noscript>
 </body>
 </html>

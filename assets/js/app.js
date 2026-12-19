@@ -1,3 +1,4 @@
+/* FalGir (c) 2026 FalGir contributors. AGPL-3.0-only with section 7(b) attribution. See LICENSE, NOTICE and LICENSE-MIT. */
 /*
  * FalGir 4 — Hafez divination.
  * Plain JavaScript, no build step. Sections:

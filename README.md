@@ -8,7 +8,7 @@
 <a href="https://amirhosseinbrooklyn.github.io/FalGir/"><img src="https://img.shields.io/badge/Open-Divan-bb044b?style=flat-square&logo=githubpages&logoColor=white" alt="Live demo"></a>
 <a href="https://github.com/AmirhosseinBrooklyn/FalGir/releases/tag/v1.0.0"><img src="https://img.shields.io/github/v/release/AmirhosseinBrooklyn/FalGir?style=flat-square&logo=github&logoColor=white" alt="Latest release"></a>
 <a href="https://github.com/AmirhosseinBrooklyn/FalGir/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/AmirhosseinBrooklyn/FalGir/deploy.yml?style=flat-square&logo=githubactions&logoColor=white" alt="Pages"></a>
-<a href="LICENSE"><img src="https://img.shields.io/github/license/AmirhosseinBrooklyn/FalGir?style=flat-square" alt="License"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-00193e?style=flat-square" alt="AGPL-3.0-only"></a>
 <a href="https://github.com/AmirhosseinBrooklyn/FalGir"><img src="https://img.shields.io/github/stars/AmirhosseinBrooklyn/FalGir?style=flat-square&logo=github&logoColor=white" alt="Stars"></a>
 </p>
 <p><a href="https://amirhosseinbrooklyn.github.io/FalGir/"><b>فال بگیرید</b></a> · <a href="README.en.md">English</a> · <a href="https://github.com/AmirhosseinBrooklyn/FalGir/releases/tag/v1.0.0">یادداشت انتشار</a></p>
@@ -43,7 +43,7 @@
 
 <p dir="ltr"><img src="https://img.shields.io/badge/Navy-00193e-00193e?style=flat-square" alt="Navy #00193e"> <img src="https://img.shields.io/badge/Pomegranate-bb044b-bb044b?style=flat-square" alt="Pomegranate #bb044b"> <img src="https://img.shields.io/badge/Slate-70747f-70747f?style=flat-square" alt="Slate #70747f"> <img src="https://img.shields.io/badge/Mist-c3c8d6-c3c8d6?style=flat-square" alt="Mist #c3c8d6"></p>
 
-وزیرمتن برای تیترها و متن و ایران‌نستعلیق برای شعر و عنوان دیوان به کار رفته‌اند.
+پتک برای تیترها و دکمه‌ها، وزیرمتن برای متن و ایران‌نستعلیق برای شعر و عنوان دیوان به کار رفته‌اند.
 
 ## 💻 اجرای محلی
 
@@ -70,13 +70,15 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 | اثر | منبع | مجوز |
 | --- | --- | --- |
-| پروژهٔ اصلی | [FalGir](https://github.com/0xramin/FalGir) · 0xramin | MIT |
+| پروژهٔ اصلی | [FalGir](https://github.com/0xramin/FalGir) · 0xramin | [MIT](LICENSE-MIT) |
 | غزل‌ها و تعبیرها | [HafezFaalDatabase](https://github.com/mahmoud-eskandari/HafezFaalDatabase) · mahmoud-eskandari | شعر حافظ در مالکیت عمومی است |
 | ایران‌نستعلیق | شورای عالی اطلاع‌رسانی | رایگان برای استفادهٔ عمومی |
 | وزیرمتن | صابر راستی‌کردار | [SIL OFL 1.1](assets/fonts/OFL-Vazirmatn.txt) |
 | صدای ورق زدن | [Book Flip Sounds](https://opengameart.org/content/book-flip-sounds) · Voltiment555 | CC0 |
 
-این پروژه با مجوز MIT منتشر شده است. [متن مجوز](LICENSE) را بخوانید.
+کد بازطراحی فال‌گیر با مجوز [AGPL-3.0-only](LICENSE) منتشر می‌شود. در نسخه‌های برگرفته از آن، نام بازطراح و پیوند مخزن را طبق [شرط حفظ اعتبار](NOTICE) نگه دارید. اگر نسخهٔ تغییریافته را روی شبکه ارائه می‌کنید، کد منبع همان نسخه را مطابق بند ۱۳ در دسترس کاربران قرار دهید.
+
+قلم [پتک](https://fontiran.com/fonts/potk) اثر مهدی ارشادی مجوز جداگانه دارد. برای استفاده در پروژهٔ خودتان، لطفاً مجوز مناسب را از فونت‌ایران بخرید.
 
 ---
 

@@ -1,13 +1,16 @@
+/* FalGir (c) 2026 FalGir contributors. AGPL-3.0-only with section 7(b) attribution. See LICENSE, NOTICE and LICENSE-MIT. */
 /* =============================================================================
    FalGir 4 — clean, calm redesign
    Palette (four colours): navy #00193e · pomegranate #bb044b · slate #70747f · mist #c3c8d6
-   Fonts: Vazirmatn for headings, interface labels and running text,
+   Fonts: Potk for headings and short interface labels, Vazirmatn for running text,
           IranNastaliq for the ghazal and the title lettering.
    ============================================================================= */
 
 /* ----------------------------------------------------------------- Fonts */
 @font-face { font-family: "Vazirmatn"; src: url("../fonts/Vazirmatn-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Vazirmatn"; src: url("../fonts/Vazirmatn-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+/* Potk ships in one (black) weight; it is declared for the whole range so the browser never fakes bold. */
+@font-face { font-family: "Potk"; src: url("../fonts/Potk.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 /* Only the glyphs of the title words (about 25 KB), so the lettering shows at once. */
 @font-face { font-family: "FalGir Title"; src: url("../fonts/IranNastaliq-title.woff2") format("woff2"); font-display: swap; }
 /* The whole Nastaliq font is downloaded only when a ghazal is shown. */
@@ -20,10 +23,10 @@
   --slate: #70747f;
   --mist: #c3c8d6;
 
-  --font-ui: "Vazirmatn", Tahoma, sans-serif;
+  --font-ui: "Potk", "Vazirmatn", Tahoma, sans-serif;
   --font-text: "Vazirmatn", Tahoma, sans-serif;
   --font-poem: "IranNastaliq", "Vazirmatn", serif;
-  --font-title: "FalGir Title", "IranNastaliq", "Vazirmatn", serif;
+  --font-title: "FalGir Title", "IranNastaliq", "Potk", "Vazirmatn", serif;
 
   --radius-lg: 28px;
   --radius: 18px;

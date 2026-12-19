@@ -8,7 +8,7 @@
 <a href="https://amirhosseinbrooklyn.github.io/FalGir/"><img src="https://img.shields.io/badge/Open-Divan-bb044b?style=flat-square&logo=githubpages&logoColor=white" alt="Live demo"></a>
 <a href="https://github.com/AmirhosseinBrooklyn/FalGir/releases/tag/v1.0.0"><img src="https://img.shields.io/github/v/release/AmirhosseinBrooklyn/FalGir?style=flat-square&logo=github&logoColor=white" alt="Latest release"></a>
 <a href="https://github.com/AmirhosseinBrooklyn/FalGir/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/AmirhosseinBrooklyn/FalGir/deploy.yml?style=flat-square&logo=githubactions&logoColor=white" alt="Pages"></a>
-<a href="LICENSE"><img src="https://img.shields.io/github/license/AmirhosseinBrooklyn/FalGir?style=flat-square" alt="License"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-00193e?style=flat-square" alt="AGPL-3.0-only"></a>
 <a href="https://github.com/AmirhosseinBrooklyn/FalGir"><img src="https://img.shields.io/github/stars/AmirhosseinBrooklyn/FalGir?style=flat-square&logo=github&logoColor=white" alt="Stars"></a>
 </p>
 <p><a href="https://amirhosseinbrooklyn.github.io/FalGir/"><b>Live demo</b></a> · <a href="README.md">فارسی</a> · <a href="https://github.com/AmirhosseinBrooklyn/FalGir/releases/tag/v1.0.0">Release notes</a></p>
@@ -43,7 +43,7 @@ These four swatches show the site’s shared palette for light and dark modes.
 
 <p dir="ltr"><img src="https://img.shields.io/badge/Navy-00193e-00193e?style=flat-square" alt="Navy #00193e"> <img src="https://img.shields.io/badge/Pomegranate-bb044b-bb044b?style=flat-square" alt="Pomegranate #bb044b"> <img src="https://img.shields.io/badge/Slate-70747f-70747f?style=flat-square" alt="Slate #70747f"> <img src="https://img.shields.io/badge/Mist-c3c8d6-c3c8d6?style=flat-square" alt="Mist #c3c8d6"></p>
 
-Vazirmatn sets the headings and text. IranNastaliq carries the poetry and title.
+Potk sets the headings and buttons, Vazirmatn the body text, and IranNastaliq the poetry and title.
 
 ## 💻 Run locally
 
@@ -70,13 +70,15 @@ Only after editing `data/hafez.json`, run `python3 tools/build_data.py` to regen
 
 | Item | Source | License |
 | --- | --- | --- |
-| Original project | [FalGir](https://github.com/0xramin/FalGir) · 0xramin | MIT |
+| Original project | [FalGir](https://github.com/0xramin/FalGir) · 0xramin | [MIT](LICENSE-MIT) |
 | Ghazals and interpretations | [HafezFaalDatabase](https://github.com/mahmoud-eskandari/HafezFaalDatabase) · mahmoud-eskandari | Hafez’s poems are public domain |
 | IranNastaliq | Supreme Council of Information and Communication Technology of Iran | Free for public use |
 | Vazirmatn | Saber Rastikerdar | [SIL OFL 1.1](assets/fonts/OFL-Vazirmatn.txt) |
 | Page turns | [Book Flip Sounds](https://opengameart.org/content/book-flip-sounds) · Voltiment555 | CC0 |
 
-Released under the MIT license — see [LICENSE](LICENSE).
+The redesigned code is licensed under [AGPL-3.0-only](LICENSE). Keep the author credit and repository URL as described in [NOTICE](NOTICE). If you run a modified version over a network, offer its corresponding source to users as required by section 13.
+
+[Potk](https://fontiran.com/fonts/potk) by Mahdi Ershadi is licensed separately. Please purchase the appropriate license from Font Iran for your own project.
 
 ---
 

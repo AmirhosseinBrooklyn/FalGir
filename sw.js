@@ -1,11 +1,12 @@
+/* FalGir (c) 2026 FalGir contributors. AGPL-3.0-only with section 7(b) attribution. See LICENSE, NOTICE and LICENSE-MIT. */
 /* FalGir service worker: the app, the poems and the fonts work offline after the first visit.
    Recitations (audio/) are streamed from the network and never cached: together they are about 80 MB. */
-const CACHE = 'falgir-1.0.0-fonts';
+const CACHE = 'falgir-1.0.0-release';
 const SHELL = [
   './',
   'index.html',
-  'assets/css/main.css?v=1.0.0-fonts',
-  'assets/js/app.js?v=1.0.0-final',
+  'assets/css/main.css?v=1.0.0-release',
+  'assets/js/app.js?v=1.0.0-release',
   'data/divan.js?v=1.0.0-final',
   'assets/fonts/Vazirmatn-Regular.woff2',
   'assets/fonts/Vazirmatn-Bold.woff2',
@@ -21,6 +22,8 @@ self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     await cache.addAll(SHELL);
+    // Keep the text readable offline even if the optional face fails to load.
+    await cache.add('assets/fonts/Potk.woff2').catch(() => {});
     await self.skipWaiting();
   })());
 });

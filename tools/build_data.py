@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# FalGir (c) 2026 FalGir contributors. AGPL-3.0-only with section 7(b) attribution. See LICENSE, NOTICE and LICENSE-MIT.
 """Builds data/divan.js from data/hafez.json.
 
 The browser needs only the verses, the interpretation and the result of each ghazal.
