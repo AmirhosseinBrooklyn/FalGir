@@ -5,11 +5,11 @@
 <h1>فال‌گیر</h1>
 <p>نیت کنید، دیوان را بگشایید و به غزل گوش بسپارید.</p>
 <p dir="ltr">
-<a href="https://amirhosseinbrooklyn.github.io/FalGir/"><img src="https://img.shields.io/badge/Open-Divan-bb044b?style=flat-square&logo=githubpages&logoColor=white" alt="Live demo"></a>
-<a href="https://github.com/AmirhosseinBrooklyn/FalGir/releases/tag/v1.0.0"><img src="https://img.shields.io/github/v/release/AmirhosseinBrooklyn/FalGir?style=flat-square&logo=github&logoColor=white" alt="Latest release"></a>
-<a href="https://github.com/AmirhosseinBrooklyn/FalGir/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/AmirhosseinBrooklyn/FalGir/pages.yml?style=flat-square&logo=githubactions&logoColor=white" alt="Pages"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-00193e?style=flat-square" alt="AGPL-3.0-only"></a>
-<a href="https://github.com/AmirhosseinBrooklyn/FalGir"><img src="https://img.shields.io/github/stars/AmirhosseinBrooklyn/FalGir?style=flat-square&logo=github&logoColor=white" alt="Stars"></a>
+<a href="https://amirhosseinbrooklyn.github.io/FalGir/"><img src="https://img.shields.io/badge/Open-Divan-bb044b?style=flat&logo=githubpages&logoColor=white" alt="Live demo"></a>
+<a href="https://github.com/AmirhosseinBrooklyn/FalGir/releases/tag/v1.0.0"><img src="https://img.shields.io/github/v/release/AmirhosseinBrooklyn/FalGir?style=flat&logo=github&logoColor=white" alt="Latest release"></a>
+<a href="https://github.com/AmirhosseinBrooklyn/FalGir/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/AmirhosseinBrooklyn/FalGir/pages.yml?style=flat&logo=githubactions&logoColor=white" alt="Pages"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-00193e?style=flat" alt="AGPL-3.0-only"></a>
+<a href="https://github.com/AmirhosseinBrooklyn/FalGir"><img src="https://img.shields.io/github/stars/AmirhosseinBrooklyn/FalGir?style=flat&logo=github&logoColor=white" alt="Stars"></a>
 </p>
 <p><a href="https://amirhosseinbrooklyn.github.io/FalGir/"><b>فال بگیرید</b></a> · <a href="README.en.md">English</a> · <a href="https://github.com/AmirhosseinBrooklyn/FalGir/releases/tag/v1.0.0">یادداشت انتشار</a></p>
 </div>
@@ -18,7 +18,7 @@
 
 در فال‌گیر می‌توانید به نیت خود دیوان را باز کنید یا غزلی آشنا را با یک واژه پیدا کنید. هر یک از ۴۹۵ غزل حافظ با دکلمه، تعبیر و نتیجهٔ تفأل همراه است.
 
-<p align="center" dir="ltr"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA"></p>
+<p align="center" dir="ltr"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-663399?style=flat&logo=css&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat&logo=pwa&logoColor=white" alt="PWA"></p>
 
 ## 🖼️ از دیوان تا تصویر فال
 
@@ -41,7 +41,7 @@
 
 این چهار نشان، پالت رنگی سایت را در هر دو حالت روشن و تاریک نشان می‌دهند. رنگ‌های اصلی فال‌گیر سرمه‌ای، اناری، سربی و مه‌آلودند.
 
-<p dir="ltr"><img src="https://img.shields.io/badge/Navy-00193e-00193e?style=flat-square" alt="Navy #00193e"> <img src="https://img.shields.io/badge/Pomegranate-bb044b-bb044b?style=flat-square" alt="Pomegranate #bb044b"> <img src="https://img.shields.io/badge/Slate-70747f-70747f?style=flat-square" alt="Slate #70747f"> <img src="https://img.shields.io/badge/Mist-c3c8d6-c3c8d6?style=flat-square" alt="Mist #c3c8d6"></p>
+<p dir="ltr"><img src="https://img.shields.io/badge/Navy-00193e-00193e?style=flat" alt="Navy #00193e"> <img src="https://img.shields.io/badge/Pomegranate-bb044b-bb044b?style=flat" alt="Pomegranate #bb044b"> <img src="https://img.shields.io/badge/Slate-70747f-70747f?style=flat" alt="Slate #70747f"> <img src="https://img.shields.io/badge/Mist-c3c8d6-c3c8d6?style=flat" alt="Mist #c3c8d6"></p>
 
 پتک برای تیترها و دکمه‌ها، وزیرمتن برای متن و ایران‌نستعلیق برای شعر و عنوان دیوان به کار رفته‌اند.
 
